@@ -1,113 +1,159 @@
+ <div align="center">
+
+<img src="assets/images/launcher_icon.png" alt="Masrofy app icon" width="132" style="border-radius: 24px;" />
+
 # 💚 Masrofy | مصروفي
 
+**A personal finance tracker built with Flutter.**
 
-## 📸 Application Preview
+Organize your income, expenses, debts, and savings goals in one place.
+
+![Flutter](https://img.shields.io/badge/Flutter-Dart%203.13.5-02569B?logo=flutter&logoColor=white)
+![State](https://img.shields.io/badge/State-Cubit%20(flutter__bloc)-0F5132)
+![Localization](https://img.shields.io/badge/Locale-Arabic%20%7C%20English-C59B27)
+![Themes](https://img.shields.io/badge/Theme-Light%20%26%20Dark-13221B)
+
+</div>
+
+---
+
+## Screens
 
 <p align="center">
   <img
     src="https://github.com/user-attachments/assets/6d5eec7f-3645-4372-bfbc-c221a17e4c3f"
-    alt="Masrofy App Preview"
+    alt="Masrofy application preview"
     width="100%"
   />
 </p>
 
----
+<p align="center"><sub>Masrofy application preview</sub></p>
 
-## 📱 About The Project
+## Features
 
-**Masrofy** is a personal finance management application designed to make managing money easier and more organized.
+| Module | What it does |
+| --- | --- |
+| **Dashboard** | View your balance, income, and expense summaries, with an option to hide or show financial values. |
+| **Expenses** | Add and delete expenses with an amount, category, date, and optional note. |
+| **Income** | Add, edit, and delete income records. |
+| **Debts** | Manage debts, track paid amounts, and monitor what remains. |
+| **Savings Goals** | Create, update, and delete goals, and track active and completed goals. |
+| **Transactions** | View income and expense records together, ordered by date. |
+| **Reports** | Review income and expenses over available date ranges, with an expense breakdown by category. |
+| **Appearance** | Switch between light and dark themes. |
+| **Localization** | Use the app in Arabic or English. |
 
-The application provides a simple and user-friendly experience that helps users monitor their financial activities, manage their transactions, and keep track of their financial goals.
+**Local-first:** Financial records are stored locally on the device using SharedPreferences, with JSON serialization. The current project does not include cloud synchronization or a remote database.
 
-## ✨ Features
+Also: full Arabic and English localization, Material 3 UI, Cairo typography, and persisted light/dark theme preferences.
 
-- 💰 **Income Management** – Track and manage your income.
-- 💸 **Expense Management** – Record and organize daily expenses.
-- 📊 **Financial Overview** – Get a clear view of your financial status.
-- 📋 **Transaction History** – Keep track of your financial transactions.
-- 🎯 **Financial Goals** – Manage and monitor your financial goals.
-- 🤝 **Debt Management** – Keep track of your debts.
-- 🌙 **Dark & Light Mode** – Choose your preferred appearance.
-- 🌍 **Localization** – Support for multiple languages.
+## Tech stack
 
-## 🛠️ Built With
+| Area | Packages / Technologies |
+| --- | --- |
+| Framework & Language | `Flutter`, `Dart` |
+| State management | `flutter_bloc` (Cubit) |
+| Navigation | `go_router` |
+| Localization | `easy_localization` |
+| Local storage | `shared_preferences` |
+| Image selection | `image_picker` |
+| Icons | `font_awesome_flutter` |
+| UI | Material 3 |
+| Typography | Cairo |
+| App configuration | `flutter_native_splash`, `flutter_launcher_icons` |
 
-- [Flutter](https://flutter.dev/) – Cross-platform UI framework.
-- [Dart](https://dart.dev/) – Programming language.
-- Material 3 – Modern user interface design.
-- Easy Localization – Application localization.
+## Architecture
 
-## 📸 Screenshots
+Feature-oriented structure using **Clean Architecture principles**. Features are organized into data, domain, and presentation layers, while shared application code lives in `core/`.
 
-<!-- Add your application screenshots inside the screenshots folder -->
+```text
+lib/
+├── core/
+│   ├── router/
+│   ├── services/
+│   ├── theme/
+│   ├── utils/
+│   └── widgets/
+│
+├── features/
+│   ├── auth/
+│   ├── debts/
+│   ├── expense/
+│   ├── goals/
+│   ├── income/
+│   ├── main/
+│   │   └── tabs/
+│   │       ├── home_tab/
+│   │       ├── more_tab/
+│   │       ├── reports_tab/
+│   │       └── transactions_tab/
+│   ├── notification/
+│   └── splash/
+│
+├── app.dart
+└── main.dart
 
-<p align="center">
-  <i>Application screenshots coming soon.</i>
-</p>
+assets/
+├── fonts/
+├── images/
+└── translations/
+    ├── ar.json
+    └── en.json
+```
 
-## 🚀 Getting Started
+The architecture separates the main responsibilities:
 
-Follow these steps to run the project locally.
+- **Presentation:** Screens, reusable widgets, Cubits, and UI states.
+- **Domain:** Entities, repository contracts, and use cases.
+- **Data:** Models, local data sources, and repository implementations.
 
-### Prerequisites
+The exact folder arrangement can vary slightly between features.
 
-- Flutter SDK
-- Dart SDK
-- Android Studio or VS Code
-- Android Emulator or Physical Device
+## Local Data Storage
 
-### Installation
+Masrofy uses **SharedPreferences** for local persistence.
 
-1. Clone the repository:
+- Financial records are serialized as JSON.
+- Data is stored locally on the device.
+- The app currently works without a remote API or cloud database.
+
+## Getting started
+
+**Requirements:**
+
+- Flutter SDK compatible with the Dart SDK constraint in `pubspec.yaml` (`^3.13.5`).
+- Android Studio or VS Code.
+- An Android emulator or connected device.
+
+**Installation:**
 
 ```bash
 git clone https://github.com/elsankary02/Masrofy.git
-```
-
-2. Navigate to the project directory:
-
-```bash
 cd Masrofy
-```
-
-3. Install dependencies:
-
-```bash
 flutter pub get
-```
-
-4. Run the application:
-
-```bash
 flutter run
 ```
 
-## 📥 Download
+## Project Status
 
-The Android version is available as a direct APK download.
+Masrofy is currently under development.
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1JdOsCbomdQlBG4v1oewEqmwLbzOBC-t8/view?usp=drivesdk">
-    <img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  </a>
-</p>
+The project includes local income, expense, debt, and savings-goal management, alongside dashboard, transaction, and reporting features.
 
-**Note:** Currently available for Android devices only. iOS support is not available yet.
+Cloud synchronization and remote API integration are not currently implemented.
 
-## 👨‍💻 Developer
+## Author
 
 **Mohamed Ibrahim (ElSankary)**
 
-Junior Flutter Developer passionate about building useful applications and creating clean, user-friendly experiences.
-
-- GitHub: [@elsankary02](https://github.com/elsankary02)
+- [GitHub](https://github.com/elsankary02)
 
 ---
 
-<p align="center">
-  Made with ❤️ using Flutter
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Masrofy – Your Money, Your Control. 💚</b>
-</p>
+Made with ❤️ using Flutter
+
+**Masrofy — Your Money, Your Control. 💚**
+
+</div>
