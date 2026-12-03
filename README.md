@@ -1,3 +1,4 @@
+```html
 <table>
   <tr>
     <td valign="middle">
@@ -6,7 +7,12 @@
       <p>Organize income, expenses, debts, and savings goals in one place.</p>
     </td>
     <td align="right" width="170">
-      <img src="assets/images/launcher_icon.png" alt="Masrofy app icon" width="132" />
+      <img
+        src="assets/images/launcher_icon.png"
+        alt="Masrofy app icon"
+        width="132"
+        style="border-radius: 24px;"
+      />
     </td>
   </tr>
 </table>
@@ -172,3 +178,4 @@ Masrofy is under development. The repository currently includes local income, ex
   <br />
   <strong>Masrofy — Your Money, Your Control. 💚</strong>
 </p>
+```
