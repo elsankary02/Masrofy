@@ -1,7 +1,5 @@
  <div align="center">
-
-<img src="assets/images/launcher_icon.png" alt="Masrofy app icon" width="132" style="border-radius: 24px;" />
-
+  
 # 💚 Masrofy | مصروفي
 
 **A personal finance tracker built with Flutter.**
