@@ -18,14 +18,14 @@ Organize your income, expenses, debts, and savings goals in one place.
 ## Screens
 
 <p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/6d5eec7f-3645-4372-bfbc-c221a17e4c3f"
-    alt="Masrofy application preview"
-    width="100%"
-  />
+  <a href="https://raw.githubusercontent.com/elsankary02/masrofy/main/assets/images/masrofy-showcase.png">
+    <img
+      src="https://raw.githubusercontent.com/elsankary02/masrofy/main/assets/images/masrofy-showcase.png"
+      alt="Masrofy application preview"
+      width="100%"
+    />
+  </a>
 </p>
-
-<p align="center"><sub>Masrofy application preview</sub></p>
 
 ## Features
 
