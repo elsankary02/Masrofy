@@ -20,18 +20,6 @@ Organize your income, expenses, debts, and savings goals in one place.
 
 ---
 
-## Screens
-
-<p align="center">
-  <a href="https://raw.githubusercontent.com/elsankary02/masrofy/master/assets/images/masrofy-showcase.png">
-    <img
-      src="https://raw.githubusercontent.com/elsankary02/masrofy/master/assets/images/masrofy-showcase.png"
-      alt="Masrofy application preview"
-      width="100%"
-    />
-  </a>
-</p>
-
 ## Features
 
 | Module | What it does |
