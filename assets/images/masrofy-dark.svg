@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Masrofy — featured project</title>
+<desc id="d">Masrofy: Your money, in one simple place. Track income, expenses, debts and savings goals in an Arabic-first personal finance app built with Flutter.</desc>
+<style>
+  .en { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .ar { font-family: 'Segoe UI', Tahoma, 'Noto Naskh Arabic', 'Geeza Pro', Arial, sans-serif; }
+  .float { animation: float 6s ease-in-out infinite; }
+  .float2 { animation: float 7s ease-in-out -3s infinite; }
+  .fadein { animation: fadein .8s ease-out both; }
+  .shine { animation: shine 5s ease-in-out infinite; }
+  .line { animation: draw 3s ease-out both; }
+  .bar { animation: rise 1.2s ease-out both; transform-box: fill-box; transform-origin: bottom; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  @keyframes fadein { from { transform: translateY(8px); } to { transform: none; } }
+  @keyframes shine { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes rise { from { transform: scaleY(.2); } to { transform: scaleY(1); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset=".55" stop-color="#10B981"/><stop offset="1" stop-color="#FACC15"/></linearGradient>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#047857"/><stop offset="1" stop-color="#10B981"/></linearGradient>
+  <linearGradient id="barg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10B981" stop-opacity=".55"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></linearGradient>
+  <radialGradient id="g1"><stop offset="0" stop-color="#10B981" stop-opacity="0.6"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2"><stop offset="0" stop-color="#FACC15" stop-opacity="0.35"/><stop offset="1" stop-color="#FACC15" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/></pattern>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#10B981" flood-opacity=".45"/></filter>
+  <clipPath id="clip"><rect width="1200" height="560" rx="24"/></clipPath>
+  <clipPath id="sA"><rect x="-92" y="-197" width="184" height="394" rx="23"/></clipPath>
+  <clipPath id="sB"><rect x="-92" y="-197" width="184" height="394" rx="23"/></clipPath>
+</defs>
+
+<rect width="1200" height="560" rx="24" fill="#08120E" stroke="#1E3A2D"/>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <circle class="shine" cx="930" cy="270" r="360" fill="url(#g1)"/>
+  <circle class="shine" cx="1170" cy="540" r="210" fill="url(#g2)"/>
+
+  <!-- diagonal light streaks -->
+  <g stroke="#34D399" stroke-linecap="round" opacity=".28">
+    <line x1="640" y1="560" x2="930" y2="-10" stroke-width="2"/>
+    <line x1="720" y1="560" x2="1010" y2="-10" stroke-width="1"/>
+    <line x1="1020" y1="560" x2="1200" y2="190" stroke-width="2"/>
+  </g>
+
+  <!-- rising bars in the background -->
+  <g>
+    <rect class="bar" x="1000" y="360" width="34" height="200" fill="url(#barg)"/>
+    <rect class="bar" x="1044" y="300" width="34" height="260" fill="url(#barg)"/>
+    <rect class="bar" x="1088" y="230" width="34" height="330" fill="url(#barg)"/>
+    <rect class="bar" x="1132" y="150" width="34" height="410" fill="url(#barg)"/>
+    <path d="M990 330 L1060 270 L1100 290 L1180 170" fill="none" stroke="#34D399" stroke-opacity=".6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- coins and paper icons -->
+  <g class="float2" opacity=".55"><circle cx="690" cy="84" r="26" fill="#FACC15" fill-opacity=".22" stroke="#FACC15" stroke-opacity=".7" stroke-width="2"/><circle cx="690" cy="84" r="18.72" fill="none" stroke="#FACC15" stroke-opacity=".5"/><text class="ar" x="690" y="93.36" text-anchor="middle" font-size="27.3" font-weight="800" fill="#FACC15">$</text></g>
+  <g class="float" opacity=".55"><circle cx="1128" cy="70" r="18" fill="#FACC15" fill-opacity=".22" stroke="#FACC15" stroke-opacity=".7" stroke-width="2"/><circle cx="1128" cy="70" r="12.96" fill="none" stroke="#FACC15" stroke-opacity=".5"/><text class="ar" x="1128" y="76.48" text-anchor="middle" font-size="18.9" font-weight="800" fill="#FACC15">$</text></g>
+  <g class="float2" opacity=".55"><circle cx="640" cy="330" r="22" fill="#FACC15" fill-opacity=".22" stroke="#FACC15" stroke-opacity=".7" stroke-width="2"/><circle cx="640" cy="330" r="15.84" fill="none" stroke="#FACC15" stroke-opacity=".5"/><text class="ar" x="640" y="337.92" text-anchor="middle" font-size="23.1" font-weight="800" fill="#FACC15">$</text></g>
+  <g class="float" opacity=".55"><circle cx="905" cy="532" r="16" fill="#FACC15" fill-opacity=".22" stroke="#FACC15" stroke-opacity=".7" stroke-width="2"/><circle cx="905" cy="532" r="11.52" fill="none" stroke="#FACC15" stroke-opacity=".5"/><text class="ar" x="905" y="537.76" text-anchor="middle" font-size="16.8" font-weight="800" fill="#FACC15">$</text></g>
+  <g class="float" opacity=".55"><circle cx="1060" cy="20" r="14" fill="#FACC15" fill-opacity=".22" stroke="#FACC15" stroke-opacity=".7" stroke-width="2"/><circle cx="1060" cy="20" r="10.08" fill="none" stroke="#FACC15" stroke-opacity=".5"/><text class="ar" x="1060" y="25.04" text-anchor="middle" font-size="14.7" font-weight="800" fill="#FACC15">$</text></g>
+  <g transform="translate(600 220) rotate(-12)" opacity=".5"><rect width="48" height="62" rx="7" fill="#34D399" fill-opacity=".14" stroke="#34D399" stroke-opacity=".6" stroke-width="2"/><rect x="9" y="12" width="30" height="4" rx="2" fill="#34D399" fill-opacity=".7"/><rect x="9" y="24" width="22" height="4" rx="2" fill="#34D399" fill-opacity=".5"/><rect x="9" y="36" width="26" height="4" rx="2" fill="#34D399" fill-opacity=".5"/></g>
+</g>
+
+<!-- left text -->
+<g class="fadein">
+  <rect x="64" y="52" width="170" height="28" rx="14" fill="url(#acc)"/>
+  <text class="en" x="149" y="71" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" letter-spacing="1">FEATURED PROJECT</text>
+  <rect x="64" y="104" width="76" height="76" rx="20" fill="url(#hero)"/>
+  <g transform="translate(102 142)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="-19" y="-13" width="38" height="26" rx="6"/><path d="M8 -3 H19 V6 H8 A4.5 4.5 0 0 1 8 -3Z"/></g>
+  <text class="en" x="160" y="152" font-size="48" font-weight="800" fill="#E6EDF3" letter-spacing="-1">Masrofy</text>
+  <text class="en" x="162" y="178" font-size="17" font-weight="600" fill="#10B981">Your money, in one simple place.</text>
+  <text class="en" x="64" y="224" font-size="17" fill="#8B949E">Track income, expenses, debts and savings goals in an</text>
+  <text class="en" x="64" y="246" font-size="17" fill="#8B949E">Arabic-first personal finance app built with Flutter.</text>
+</g>
+<g class="fadein" style="animation-delay:0.2s"><rect x="64" y="284" width="40" height="40" rx="12" fill="#10B981" fill-opacity=".16"/><circle cx="84" cy="304" r="7" fill="#10B981"/><text class="en" x="120" y="301" font-size="18" font-weight="700" fill="#E6EDF3">Smart tracking</text><text class="en" x="120" y="322" font-size="15" fill="#8B949E">Income, expenses and daily totals at a glance.</text></g>
+<g class="fadein" style="animation-delay:0.35s"><rect x="64" y="340" width="40" height="40" rx="12" fill="#FACC15" fill-opacity=".16"/><circle cx="84" cy="360" r="7" fill="#FACC15"/><text class="en" x="120" y="357" font-size="18" font-weight="700" fill="#E6EDF3">Debts &amp; goals</text><text class="en" x="120" y="378" font-size="15" fill="#8B949E">Stay on top of what you owe and what you save.</text></g>
+<g class="fadein" style="animation-delay:0.5s"><rect x="64" y="396" width="40" height="40" rx="12" fill="#14B8A6" fill-opacity=".16"/><circle cx="84" cy="416" r="7" fill="#14B8A6"/><text class="en" x="120" y="413" font-size="18" font-weight="700" fill="#E6EDF3">Arabic &amp; English</text><text class="en" x="120" y="434" font-size="15" fill="#8B949E">Localized with Easy Localization.</text></g>
+<rect x="64" y="462" width="84.8" height="30" rx="15" fill="#13221B" stroke="#22362C"/><text class="en" x="106.4" y="482" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E6EDF3">Flutter</text>
+<rect x="156.8" y="462" width="68" height="30" rx="15" fill="#13221B" stroke="#22362C"/><text class="en" x="190.8" y="482" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E6EDF3">Cubit</text>
+<rect x="232.8" y="462" width="93.2" height="30" rx="15" fill="#13221B" stroke="#22362C"/><text class="en" x="279.4" y="482" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E6EDF3">GoRouter</text>
+<rect x="334" y="462" width="168.8" height="30" rx="15" fill="#13221B" stroke="#22362C"/><text class="en" x="418.4" y="482" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E6EDF3">Easy Localization</text>
+
+<!-- PHONE A: back, tilted left -->
+<g transform="translate(815 268) rotate(-8)"><g class="float2">
+  <rect x="-100" y="-205" width="200" height="410" rx="30" fill="#0B0C10" stroke="#10B981" stroke-opacity=".55" stroke-width="2" filter="url(#glow)"/>
+  <g clip-path="url(#sA)">
+    <rect x="-92" y="-197" width="184" height="394" fill="#0B1410"/>
+    <text class="ar" x="84" y="-168" text-anchor="end" font-size="7" fill="#93A59A">مرحبا بك في مصروفي</text>
+    <text class="ar" x="84" y="-153" text-anchor="end" font-size="12" font-weight="800" fill="#EAF1EC">الملخص المالي</text>
+    <circle cx="-72" cy="-160" r="9" fill="#10B981" fill-opacity=".2"/>
+    <rect x="-82" y="-135" width="164" height="72" rx="12" fill="url(#hero)"/>
+    <text class="ar" x="72" y="-118" text-anchor="end" font-size="7" fill="#fff" fill-opacity=".85">إجمالي الرصيد</text>
+    <text class="en" x="72" y="-97" text-anchor="end" font-size="15" font-weight="800" fill="#fff">4,900</text>
+    <text class="ar" x="72" y="-85" text-anchor="end" font-size="6" fill="#fff" fill-opacity=".9">إجمالي الدخل 19,500</text>
+    <path class="line" d="M-72 -69 L-45 -77 L-21 -73 L6 -83 L30 -79 L72 -91" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/>
+    <g>
+      <rect x="44" y="-52" width="38" height="38" rx="9" fill="#13221B" stroke="#22362C"/><circle cx="63" cy="-39" r="5" fill="#10B981"/><text class="ar" x="63" y="-22" text-anchor="middle" font-size="5.7" font-weight="700" fill="#EAF1EC">الأهداف</text>
+      <rect x="0" y="-52" width="38" height="38" rx="9" fill="#13221B" stroke="#22362C"/><circle cx="19" cy="-39" r="5" fill="#10B981"/><text class="ar" x="19" y="-22" text-anchor="middle" font-size="5.7" font-weight="700" fill="#EAF1EC">الديون</text>
+      <rect x="-44" y="-52" width="38" height="38" rx="9" fill="#13221B" stroke="#22362C"/><circle cx="-25" cy="-39" r="5" fill="#10B981"/><text class="ar" x="-25" y="-22" text-anchor="middle" font-size="5.7" font-weight="700" fill="#EAF1EC">دخل</text>
+      <rect x="-88" y="-52" width="38" height="38" rx="9" fill="#13221B" stroke="#22362C"/><circle cx="-69" cy="-39" r="5" fill="#10B981"/><text class="ar" x="-69" y="-22" text-anchor="middle" font-size="5.7" font-weight="700" fill="#EAF1EC">مصروف</text>
+    </g>
+    <rect x="-82" y="-2" width="164" height="26" rx="8" fill="#13221B" stroke="#22362C"/>
+    <rect x="58" y="2" width="17" height="17" rx="5" fill="#10B981" fill-opacity=".85"/>
+    <text class="ar" x="52" y="14" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">مصاريف اليوم</text>
+    <text class="en" x="-74" y="14" font-size="7" font-weight="700" fill="#F87171">6,000</text>
+    <rect x="-82" y="30" width="164" height="26" rx="8" fill="#13221B" stroke="#22362C"/>
+    <rect x="58" y="34" width="17" height="17" rx="5" fill="#10B981" fill-opacity=".85"/>
+    <text class="ar" x="52" y="46" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">دخل الشهر</text>
+    <text class="en" x="-74" y="46" font-size="7" font-weight="700" fill="#34D399">10,900</text>
+    <rect x="-92" y="169" width="184" height="28" fill="#13221B"/>
+    <g fill="#93A59A"><circle cx="-70" cy="180" r="3" fill="#10B981"/><circle cx="-35" cy="180" r="3"/><circle cx="0" cy="180" r="3"/><circle cx="35" cy="180" r="3"/><circle cx="70" cy="180" r="3"/></g>
+  </g>
+  <rect x="-18" y="-199" width="36" height="8" rx="4" fill="#0B0C10"/>
+</g></g>
+
+<!-- PHONE B: front, tilted right -->
+<g transform="translate(1010 298) rotate(7)"><g class="float">
+  <rect x="-100" y="-205" width="200" height="410" rx="30" fill="#0B0C10" stroke="#10B981" stroke-opacity=".55" stroke-width="2" filter="url(#shadow)"/>
+  <g clip-path="url(#sB)">
+    <rect x="-92" y="-197" width="184" height="394" fill="#0B1410"/>
+    <text class="ar" x="84" y="-165" text-anchor="end" font-size="11" font-weight="800" fill="#EAF1EC">المعاملات</text>
+    <text class="ar" x="84" y="-152" text-anchor="end" font-size="6.5" fill="#93A59A">هذا الشهر</text>
+    <!-- ring card -->
+    <rect x="-82" y="-136" width="164" height="62" rx="12" fill="#13221B" stroke="#22362C"/>
+    <circle cx="48" cy="-105" r="19" fill="none" stroke="#22362C" stroke-width="7"/>
+    <circle cx="48" cy="-105" r="19" fill="none" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-dasharray="75 120" transform="rotate(-90 48 -105)"/>
+    <text class="en" x="48" y="-102" text-anchor="middle" font-size="8" font-weight="800" fill="#EAF1EC">62%</text>
+    <text class="ar" x="18" y="-110" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">ميزانية الشهر</text>
+    <text class="en" x="-74" y="-102" font-size="9" font-weight="800" fill="#34D399">10,906</text>
+    <!-- rows -->
+    <rect x="-82" y="-66" width="164" height="28" rx="8" fill="#13221B" stroke="#22362C"/><rect x="58" y="-60" width="17" height="17" rx="5" fill="#10B981" fill-opacity=".85"/>
+    <text class="ar" x="52" y="-54" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">راتب</text><text class="ar" x="52" y="-46" text-anchor="end" font-size="5.5" fill="#93A59A">دخل</text><text class="en" x="-74" y="-48" font-size="7" font-weight="700" fill="#34D399">+10,906</text>
+    <rect x="-82" y="-32" width="164" height="28" rx="8" fill="#13221B" stroke="#22362C"/><rect x="58" y="-26" width="17" height="17" rx="5" fill="#FACC15" fill-opacity=".85"/>
+    <text class="ar" x="52" y="-20" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">تسوق</text><text class="ar" x="52" y="-12" text-anchor="end" font-size="5.5" fill="#93A59A">مصروف</text><text class="en" x="-74" y="-14" font-size="7" font-weight="700" fill="#F87171">-4,000</text>
+    <rect x="-82" y="2" width="164" height="28" rx="8" fill="#13221B" stroke="#22362C"/><rect x="58" y="8" width="17" height="17" rx="5" fill="#06B6D4" fill-opacity=".85"/>
+    <text class="ar" x="52" y="14" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">مواصلات</text><text class="ar" x="52" y="22" text-anchor="end" font-size="5.5" fill="#93A59A">مصروف</text><text class="en" x="-74" y="20" font-size="7" font-weight="700" fill="#F87171">-1,000</text>
+    <rect x="-82" y="36" width="164" height="28" rx="8" fill="#13221B" stroke="#22362C"/><rect x="58" y="42" width="17" height="17" rx="5" fill="#8B5CF6" fill-opacity=".85"/>
+    <text class="ar" x="52" y="48" text-anchor="end" font-size="7" font-weight="700" fill="#EAF1EC">فواتير</text><text class="ar" x="52" y="56" text-anchor="end" font-size="5.5" fill="#93A59A">مصروف</text><text class="en" x="-74" y="54" font-size="7" font-weight="700" fill="#F87171">-1,000</text>
+    <rect x="-92" y="169" width="184" height="28" fill="#13221B"/>
+    <g fill="#93A59A"><circle cx="-70" cy="180" r="3"/><circle cx="-35" cy="180" r="3"/><circle cx="0" cy="180" r="3"/><circle cx="35" cy="180" r="3"/><circle cx="70" cy="180" r="3" fill="#10B981"/></g>
+  </g>
+  <rect x="-18" y="-199" width="36" height="8" rx="4" fill="#0B0C10"/>
+</g></g>
+
+<!-- floating icon tile: wallet (bottom-left of phones) -->
+<g transform="translate(700 430) rotate(-8)"><g class="float">
+  <rect x="-36" y="-36" width="72" height="72" rx="16" fill="#0E1F17" stroke="#10B981" stroke-opacity=".7" stroke-width="2" filter="url(#glow)"/>
+  <g fill="none" stroke="#34D399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-20" y="-13" width="40" height="28" rx="6"/><path d="M-20 -5 H12"/><path d="M6 3 H20 V11 H6 A4 4 0 0 1 6 3Z"/></g>
+  <circle cx="-4" cy="-22" r="4" fill="#FACC15"/>
+</g></g>
+
+<!-- floating icon tile: growth chart (bottom-right) -->
+<g transform="translate(1112 440) rotate(6)"><g class="float2">
+  <rect x="-38" y="-38" width="76" height="76" rx="16" fill="#0E1F17" stroke="#10B981" stroke-opacity=".8" stroke-width="2" filter="url(#glow)"/>
+  <g fill="#10B981"><rect x="-24" y="8" width="9" height="16" rx="2"/><rect x="-10" y="-2" width="9" height="26" rx="2"/><rect x="4" y="-12" width="9" height="36" rx="2"/><rect x="18" y="-22" width="9" height="46" rx="2" fill="#34D399"/></g>
+  <path d="M-26 -4 L-8 -16 L6 -8 L24 -28" fill="none" stroke="#FACC15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 -28 H24 V-19" fill="none" stroke="#FACC15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowZjIzMDBmMS1kZjJkLTQ3ZTYtODQwNS00OTA2NzMwNTg3NjMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKtmsQBjdE3drmmOixwzfCEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5Yzk4ODhiMi02ZWY3LTRmY2ItODQ3My1mMDc0MTQzM2NkNGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoytewY6mW7nQYldvalbJKmgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqorXUcTTo6UqVu4/V2eLJruEoUiklnlo8RYHf5rkH2SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOw1HobyvfowYtqHgepTTUgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIc4VOd2Idf1qdbDHmkjVYSTh6KDwDmsBvW3zPhDGsvEZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUbiZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjBmMjMwMGYxLWRmMmQtNDdlNi04NDA1LTQ5MDY3MzA1ODc2My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUxZjRhZWRmLWQ5NjYtNGIzOS1iYzg4LWJhZjBmNTIwZGNkM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCqitdRxNOjpSpW7j9XZ4smu4ShSKSWeWjxFgd/muQfZKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDdEamC7auVYEf34V9hIJAc8pc0U7/pe5E4Vh4kijVVuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggkwhw2IQpBy/tmxiXlS53Zt/Dv1Dqu+CvjJA8sqYIu7Z0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPiZWvtfIO3ac44dc3VHRjV2+qR4pY+67lX33js3j5ivO7dFbxe26IxUoaV/GDxORwRhGrrovhvGJTQaiHLeCYY=</c2pa:manifest></metadata></svg>
