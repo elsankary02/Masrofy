@@ -7,8 +7,8 @@
 Organize your income, expenses, debts, and savings goals in one place.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/image/masrofy-dark.svg">
-  <img alt="Masrofy App Showcase" src="assets/image/masrofy-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/images/masrofy-dark.svg">
+  <img alt="Masrofy App Showcase" src="assets/images/masrofy-light.svg" width="100%">
 </picture>
 
 ![Flutter](https://img.shields.io/badge/Flutter-Dart%203.13.5-02569B?logo=flutter&logoColor=white)
