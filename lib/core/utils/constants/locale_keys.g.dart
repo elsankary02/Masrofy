@@ -1,6 +1,6 @@
 // DO NOT EDIT. This is code generated via package:easy_localization/generate.dart
 
-//// ignore_for_file: constant_identifier_names
+//ignore_for_file: constant_identifier_names
 
 abstract class LocaleKeys {
   static const add_expense = 'add_expense';
@@ -57,6 +57,7 @@ abstract class LocaleKeys {
   static const from_income = 'from_income';
   static const from_last_month = 'from_last_month';
   static const from_last_year = 'from_last_year';
+  static const get_started = 'get_started';
   static const goal_name = 'goal_name';
   static const goals = 'goals';
   static const google_sign_in = 'google_sign_in';

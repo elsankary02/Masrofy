@@ -14,7 +14,7 @@ class UserModel {
   factory UserModel.fromMap(Map<String, dynamic> map) {
     return UserModel(
       id: map['id'] as String? ?? 'local_user',
-      name: map['name'] as String? ?? 'مستخدم مصروفي',
+      name: map['name'] as String? ?? 'Masrofy User',
       email: map['email'] as String? ?? '',
       photoPath: map['photoPath'] as String? ?? '',
     );

@@ -22,8 +22,19 @@ class AuthLocalDataSourceImpl implements AuthLocalDataSource {
   @override
   UserModel? getSavedUser() {
     final raw = SPService.getString(_userKey);
-    if (raw == null || raw.isEmpty) return null;
-    return UserModel.fromMap(jsonDecode(raw) as Map<String, dynamic>);
+    if (raw == null || raw.trim().isEmpty) return null;
+    try {
+      final decoded = jsonDecode(raw);
+      if (decoded is Map<String, dynamic>) {
+        return UserModel.fromMap(decoded);
+      }
+      if (decoded is Map) {
+        return UserModel.fromMap(Map<String, dynamic>.from(decoded));
+      }
+      return null;
+    } catch (_) {
+      return null;
+    }
   }
 
   @override
@@ -36,5 +47,6 @@ class AuthLocalDataSourceImpl implements AuthLocalDataSource {
   @override
   Future<void> clearSession() async {
     await SPService.setBool(_isLoggedInKey, false);
+    await SPService.remove(_userKey);
   }
 }

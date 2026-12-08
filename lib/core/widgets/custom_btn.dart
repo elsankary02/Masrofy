@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:masrofy/core/theme/app_text_styles.dart';
 
 enum ButtonVariant { primary, secondary, tertiary, outlined, text }
 
@@ -112,13 +113,17 @@ class CustomBtn extends StatelessWidget {
         ),
       );
     }
-
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       mainAxisSize: MainAxisSize.min,
       children: [
         if (icon != null) ...[icon!, const SizedBox(width: 8)],
-        Text(text, style: style),
+        Text(
+          text,
+          style: (style ?? AppTextStyles.button).copyWith(
+            color: style?.color ?? textColor,
+          ),
+        ),
       ],
     );
   }

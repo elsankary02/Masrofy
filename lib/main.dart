@@ -4,11 +4,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'app.dart';
+import 'core/di/service_locator.dart';
 import 'core/services/shared_preferences.dart';
 import 'core/utils/constants/app_strings.dart';
-import 'features/auth/data/datasources/auth_local_datasource.dart';
-import 'features/auth/data/repositories/auth_repository_impl.dart';
-import 'features/auth/presentation/cubit/auth_cubit.dart';
 import 'features/main/tabs/more_tab/presentation/cubits/locale_cubit.dart';
 import 'features/main/tabs/more_tab/presentation/cubits/theme_cubit.dart';
 
@@ -18,8 +16,7 @@ void main() async {
   await EasyLocalization.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
 
-  final authCubit = AuthCubit(AuthRepositoryImpl(AuthLocalDataSourceImpl()))
-    ..checkSession();
+  final authCubit = AppDependencies.createAuthCubit();
 
   runApp(
     EasyLocalization(

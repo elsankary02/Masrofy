@@ -5,11 +5,9 @@ import '../../features/auth/presentation/cubit/auth_cubit.dart';
 class AppDependencies {
   AppDependencies._();
 
-  static late final AuthCubit authCubit;
-
-  static void init() {
+  static AuthCubit createAuthCubit() {
     final dataSource = AuthLocalDataSourceImpl();
     final repository = AuthRepositoryImpl(dataSource);
-    authCubit = AuthCubit(repository)..checkSession();
+    return AuthCubit(repository)..checkSession();
   }
 }

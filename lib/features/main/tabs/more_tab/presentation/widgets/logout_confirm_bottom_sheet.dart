@@ -1,5 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../../../core/router/go_router.dart';
 import '../../../../../../core/router/named_routes.dart';
@@ -9,6 +10,8 @@ import '../../../../../../core/utils/constants/locale_keys.g.dart';
 import '../../../../../../core/utils/extensions/extensions.dart';
 import '../../../../../../core/utils/extensions/screen_helper_extension.dart';
 import '../../../../../../core/widgets/custom_btn.dart';
+import '../../../../../auth/presentation/cubit/auth_cubit.dart';
+import '../../../../../auth/presentation/cubit/auth_state.dart';
 import '../../../home_tab/presentation/pages/home_tab.dart';
 import '../../../reports_tab/presentation/pages/reports_tab.dart';
 import '../../../transactions_tab/presentation/page/transactions_tab.dart';
@@ -22,7 +25,7 @@ class LogoutConfirmBottomSheet extends StatefulWidget {
 }
 
 class _LogoutConfirmBottomSheetState extends State<LogoutConfirmBottomSheet> {
-  bool _clearLocalData = true;
+  bool _clearLocalData = false;
   bool _isClearing = false;
 
   static const List<String> _financialKeys = [
@@ -35,6 +38,25 @@ class _LogoutConfirmBottomSheetState extends State<LogoutConfirmBottomSheet> {
   Future<void> _confirmLogout() async {
     if (_isClearing) return;
     setState(() => _isClearing = true);
+
+    final authCubit = context.read<AuthCubit>();
+    await authCubit.logout();
+    if (!mounted) return;
+
+    if (authCubit.state.status == AuthStatus.error) {
+      setState(() => _isClearing = false);
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+          SnackBar(
+            content: Text(
+              authCubit.state.errorMessage ?? LocaleKeys.error_general.tr(),
+            ),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      return;
+    }
 
     if (_clearLocalData) {
       for (final key in _financialKeys) {
@@ -143,14 +165,14 @@ class _LogoutConfirmBottomSheetState extends State<LogoutConfirmBottomSheet> {
                 child: CustomBtn(
                   text: LocaleKeys.cancel.tr(),
                   variant: ButtonVariant.text,
+                  isDisabled: _isClearing,
                   onPressed: () => Navigator.of(context).pop(false),
                 ),
               ),
               Expanded(
                 child: CustomBtn(
-                  text: _isClearing
-                      ? LocaleKeys.in_progress.tr()
-                      : LocaleKeys.logout.tr(),
+                  text: LocaleKeys.logout.tr(),
+                  isLoading: _isClearing,
                   onPressed: _confirmLogout,
                 ),
               ),

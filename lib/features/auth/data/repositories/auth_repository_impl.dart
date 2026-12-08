@@ -15,13 +15,13 @@ class AuthRepositoryImpl implements AuthRepository {
 
   @override
   Future<UserModel> loginLocal({
-    String name = 'مستخدم مصروفي',
+    String name = 'Masrofy User',
     String email = '',
     String photoPath = '',
   }) {
     final user = UserModel(
       id: 'local_user',
-      name: name.trim().isEmpty ? 'مستخدم مصروفي' : name.trim(),
+      name: name.trim().isEmpty ? 'Masrofy User' : name.trim(),
       email: email.trim(),
       photoPath: photoPath,
     );

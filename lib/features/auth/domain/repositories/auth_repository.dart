@@ -4,7 +4,7 @@ abstract class AuthRepository {
   bool isLoggedIn();
   UserModel? getSavedUser();
   Future<UserModel> loginLocal({
-    String name = 'مستخدم مصروفي',
+    String name = 'Masrofy User',
     String email = '',
     String photoPath = '',
   });

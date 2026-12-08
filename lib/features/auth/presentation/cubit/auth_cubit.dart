@@ -28,7 +28,7 @@ class AuthCubit extends Cubit<AuthState> {
   }
 
   Future<void> loginLocal({
-    String name = 'مستخدم مصروفي',
+    String name = 'Masrofy User',
     String email = '',
     String photoPath = '',
   }) async {

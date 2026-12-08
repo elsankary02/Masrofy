@@ -1,8 +1,8 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:go_router/go_router.dart';
 
-import '../../core/router/go_router.dart';
 import '../../core/router/named_routes.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/constants/locale_keys.g.dart';
@@ -30,9 +30,9 @@ class _SplashPageState extends State<SplashPage> {
       if (!mounted) return;
       final authState = context.read<AuthCubit>().state;
       if (authState.status == AuthStatus.authenticated) {
-        router.go(NamedRoutes.main);
+        context.go(NamedRoutes.main);
       } else {
-        router.go(NamedRoutes.auth);
+        context.go(NamedRoutes.auth);
       }
     });
   }

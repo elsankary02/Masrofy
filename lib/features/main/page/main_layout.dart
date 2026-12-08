@@ -133,7 +133,7 @@ class _QuickAddFab extends StatelessWidget {
               CustomBtn(
                 text: LocaleKeys.add_expense.tr(),
                 onPressed: () async {
-                  Navigator.pop(sheetContext);
+                  router.pop(sheetContext);
                   await router.push(NamedRoutes.expense);
                   onReturnedFromAdd?.call();
                 },
